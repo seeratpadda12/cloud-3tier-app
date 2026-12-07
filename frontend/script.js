@@ -1,6 +1,6 @@
 console.log("SCRIPT.JS IS RUNNING");
 
-const API_URL = "http://13.201.226.215:8000";
+const API_URL = "https://d1y58jcm20b9rf.cloudfront.net";
 
 const status = document.getElementById("statusBadge");
 const button = document.getElementById("checkHealthBtn");
