@@ -1,6 +1,6 @@
 console.log("SCRIPT.JS IS RUNNING");
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "http://13.201.226.215:8000";
 
 const status = document.getElementById("statusBadge");
 const button = document.getElementById("checkHealthBtn");
